@@ -1,4 +1,4 @@
-# 🎄 Feliz e Abençoado Natal
+#🎄 Feliz e Abençoado Natal
 
 Landing page comemorativa de Natal da **Assembleia de Deus Pentecostal – Ministério Sossego em Cristo, Marçar – Congregação Embaixada de Cristo**.
 
@@ -44,12 +44,4 @@ natal-embaixada/
 
 O projecto está preparado para publicação através do **GitHub Pages**.
 
-## ❤️ Instituição
-
-**Assembleia de Deus Pentecostal**  
-Ministério Sossego em Cristo, Marçar  
-Congregação Embaixada de Cristo
-
 ---
-
-*Uma mensagem de amor, esperança e fé. Feliz e Abençoado Natal!*
