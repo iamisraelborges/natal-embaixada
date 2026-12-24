@@ -1,0 +1,401 @@
+/* -------------------------------------------------------
+   FELIZ NATAL — CONGREGAÇÃO EMBAIXADA DE CRISTO
+   Cores: castanho, creme, bordô e dourado
+   ------------------------------------------------------- */
+:root {
+  --ink: #2b201b;
+  --dark: #241713;
+  --dark-2: #3b2118;
+  --cream: #fbf3e7;
+  --cream-deep: #f2e4d0;
+  --gold: #d7ad62;
+  --gold-light: #f2d89e;
+  --burgundy: #742c2b;
+  --burgundy-dark: #541e20;
+  --text: #342923;
+  --muted: #806e60;
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "DM Sans", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #e9dfd2;
+  color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+.page-shell {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--cream);
+  box-shadow: 0 16px 60px rgba(38, 24, 16, .14);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 690px;
+  padding: 26px clamp(20px, 5vw, 42px) 76px;
+  overflow: hidden;
+  color: #fff8ed;
+  background:
+    radial-gradient(ellipse at 78% 26%, rgba(189, 126, 53, .34), transparent 37%),
+    radial-gradient(ellipse at 10% 80%, rgba(133, 72, 36, .34), transparent 42%),
+    linear-gradient(135deg, #211512 0%, #392118 54%, #1f1512 100%);
+}
+.hero::before, .hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 290px;
+  height: 290px;
+  border: 1px solid rgba(225, 186, 112, .15);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.hero::before { top: -185px; right: -100px; }
+.hero::after { bottom: 4px; left: -220px; width: 360px; height: 360px; }
+.hero-glow {
+  position: absolute;
+  z-index: -1;
+  width: 280px;
+  height: 280px;
+  top: 80px;
+  right: -120px;
+  border-radius: 50%;
+  background: rgba(231, 178, 91, .12);
+  filter: blur(55px);
+}
+.pine-top {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  color: rgba(231, 194, 128, .48);
+  font-size: 28px;
+}
+.church-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: 600px;
+  margin: 0 auto;
+  padding-bottom: 27px;
+  border-bottom: 1px solid rgba(225, 186, 112, .25);
+}
+.church-logo {
+  flex: 0 0 88px;
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+}
+.church-identification { min-width: 0; }
+.church-name {
+  margin: 0 0 4px;
+  color: var(--gold-light);
+  font-family: var(--serif);
+  font-size: clamp(16px, 3.8vw, 21px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+.ministry {
+  margin: 0 0 7px;
+  color: #f5e9d8;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.congregation {
+  display: inline-block;
+  margin: 0;
+  padding: 5px 9px;
+  border: 1px solid rgba(239, 207, 153, .4);
+  border-radius: 99px;
+  color: #fff5e7;
+  background: rgba(116, 44, 43, .78);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.hero-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 520px;
+  margin: 43px auto 0;
+  text-align: center;
+}
+.eyebrow {
+  margin: 0 0 8px;
+  color: #e7c98f;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+.hero h1 {
+  margin: 0;
+  color: #fff8ef;
+  font-family: var(--serif);
+  font-size: clamp(58px, 13vw, 104px);
+  font-weight: 600;
+  letter-spacing: -.065em;
+  line-height: .96;
+}
+.hero h1 span {
+  display: block;
+  color: var(--gold-light);
+  font-style: italic;
+}
+.hero-subtitle {
+  margin: 18px 0 0;
+  color: #f5e9d8;
+  font-family: var(--serif);
+  font-size: clamp(15px, 3.8vw, 19px);
+  line-height: 1.55;
+}
+.star-divider {
+  display: block;
+  margin: 16px 0 10px;
+  color: var(--gold);
+  font-size: 28px;
+}
+.pastors-photo-wrap {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 510px);
+  margin: 12px auto 0;
+}
+.pastors-photo {
+  display: block;
+  width: 100%;
+  max-height: 510px;
+  object-fit: cover;
+  object-position: center 28%;
+  border: 1px solid rgba(238, 203, 140, .58);
+  border-radius: 10px 10px 100px 10px;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, .34);
+}
+.photo-caption {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 7px 12px;
+  border: 1px solid rgba(255, 237, 202, .45);
+  border-radius: 99px;
+  color: #fff6e8;
+  background: rgba(36, 23, 19, .76);
+  font-family: var(--serif);
+  font-size: 13px;
+  font-style: italic;
+}
+.hero-bottom-curve {
+  position: absolute;
+  z-index: 1;
+  right: -8%;
+  bottom: -56px;
+  left: -8%;
+  height: 100px;
+  border-top: 3px solid var(--gold);
+  border-radius: 50% 50% 0 0 / 35% 35% 0 0;
+  background: var(--cream);
+}
+
+/* MESSAGE */
+.message-section {
+  position: relative;
+  padding: 42px clamp(22px, 6vw, 58px) 48px;
+  background:
+    radial-gradient(rgba(153, 112, 62, .08) .7px, transparent .7px) 0 0 / 8px 8px,
+    linear-gradient(180deg, var(--cream) 0%, #f8eddd 100%);
+  text-align: center;
+}
+.section-kicker {
+  margin: 0 0 9px;
+  color: #9a7545;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+.message-section > h2 {
+  margin: 0 auto 26px;
+  color: var(--burgundy);
+  font-family: var(--serif);
+  font-size: clamp(25px, 6vw, 36px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.message-section > h2 em { color: #a77a37; }
+.message-card {
+  max-width: 590px;
+  margin: 0 auto;
+  text-align: left;
+}
+.message-card p {
+  margin: 0 0 22px;
+  color: var(--text);
+  font-size: clamp(15px, 3.8vw, 17px);
+  line-height: 1.85;
+}
+.message-card p:last-child { margin-bottom: 30px; }
+.emoji { white-space: nowrap; }
+
+/* GREETING */
+.greeting-panel {
+  position: relative;
+  max-width: 590px;
+  margin: 12px auto 0;
+  padding: 27px 22px 25px;
+  border: 1px solid #d6ad67;
+  border-radius: 18px;
+  outline: 1px solid rgba(214, 173, 103, .35);
+  outline-offset: 4px;
+  color: #fff5e9;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(197, 127, 75, .24), transparent 70%),
+    linear-gradient(145deg, #7d302e, #551e20);
+  box-shadow: 0 12px 28px rgba(81, 39, 29, .12);
+}
+.greeting-ornament {
+  display: block;
+  margin-bottom: 9px;
+  color: var(--gold-light);
+  font-size: 23px;
+}
+.greeting-panel p {
+  max-width: 480px;
+  margin: 0 auto 10px;
+  color: #fff0df;
+  font-family: var(--serif);
+  font-size: clamp(14px, 3.5vw, 17px);
+  font-style: italic;
+  line-height: 1.6;
+}
+.greeting-panel h2 {
+  margin: 0;
+  color: var(--gold-light);
+  font-family: var(--serif);
+  font-size: clamp(27px, 7vw, 43px);
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.15;
+}
+.greeting-emoji {
+  display: block;
+  margin-top: 12px;
+  font-size: 21px;
+}
+
+/* FOOTER */
+.footer {
+  position: relative;
+  padding: 45px 22px 24px;
+  color: #f8e9d3;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(195, 132, 64, .23), transparent 55%),
+    linear-gradient(180deg, #3b241a, #211512);
+  text-align: center;
+}
+.nativity {
+  max-width: 500px;
+  margin: 0 auto 30px;
+  padding: 0 12px 25px;
+  border-bottom: 1px solid rgba(224, 185, 112, .28);
+}
+.nativity-star {
+  display: block;
+  color: var(--gold-light);
+  font-size: 34px;
+  text-shadow: 0 0 22px rgba(242, 216, 158, .55);
+}
+.nativity-line {
+  display: block;
+  width: 1px;
+  height: 28px;
+  margin: 2px auto 8px;
+  background: linear-gradient(var(--gold), transparent);
+}
+.nativity p {
+  margin: 0 0 5px;
+  color: #f5e4cc;
+  font-family: var(--serif);
+  font-size: 15px;
+  font-style: italic;
+  line-height: 1.5;
+}
+.nativity small {
+  color: var(--gold-light);
+  font-size: 11px;
+  letter-spacing: .08em;
+}
+.footer-signature p {
+  margin: 0 0 5px;
+  color: #e9d3b5;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 14px;
+}
+.footer-signature strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--gold-light);
+  font-family: var(--serif);
+  font-size: 15px;
+}
+.footer-signature span {
+  display: block;
+  color: #cdbba5;
+  font-size: 10px;
+  line-height: 1.6;
+}
+.copyright {
+  margin: 26px 0 0;
+  color: rgba(235, 218, 195, .55);
+  font-size: 10px;
+}
+
+/* APPEARANCE */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .75s ease, transform .75s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (min-width: 700px) {
+  .hero {
+    min-height: 760px;
+    padding-top: 34px;
+  }
+  .hero-copy { margin-top: 54px; }
+  .pastors-photo-wrap { width: min(78%, 470px); }
+  .message-section { padding-top: 58px; padding-bottom: 64px; }
+  .message-card p { line-height: 1.95; }
+}
+@media (max-width: 380px) {
+  .hero { padding-right: 17px; padding-left: 17px; }
+  .church-header { gap: 10px; }
+  .church-logo { flex-basis: 72px; width: 72px; height: 72px; }
+  .ministry { font-size: 11px; }
+  .congregation { font-size: 9px; }
+  .hero-copy { margin-top: 35px; }
+  .message-section { padding-right: 19px; padding-left: 19px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
